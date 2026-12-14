@@ -1,0 +1,10 @@
+{
+  "description": "A calming morning journal welcomes users with a personalized greeting and a button to begin reflecting on their day.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
